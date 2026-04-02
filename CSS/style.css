@@ -1,0 +1,45 @@
+div{
+    
+    width:60%;
+    padding: 20px;
+    border-radius: 2px;
+    border-color: lightgrey;
+    border-style: dotted;
+
+    margin:-left 50px; 
+    
+    .container {
+    display: flex; /* deixa lado a lado */
+    gap: 20px; /* espaço entre as caixas */
+}
+
+.box {
+    border: 2px dashed gray;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+}
+
+button{
+
+ width: 100%;}
+ 
+.input-style{
+    margin-bottom: 20px; 
+
+
+
+}
+
+#input-task-name{
+    display: block;
+    margin-top: 20px;
+    width: 100%;
+}
+#input-task-description{
+display: block;
+    margin-top: 20px;
+    width: 100%;
+}
